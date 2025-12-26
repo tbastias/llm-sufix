@@ -121,3 +121,65 @@ Son **formatos o métodos de cuantización**.
 - **Ejecución local (Ollama, Cortex)** → `instruct + gguf`
 
 ---
+
+# Sufijos más usados para modelos con visión
+
+Esta sección describe los sufijos más comunes utilizados en modelos de lenguaje que pueden procesar imágenes (Vision / Multimodal).
+
+---
+
+## `vision`
+
+Indica explícitamente que el modelo tiene **capacidad visual**, es decir, puede recibir imágenes como entrada además de texto.
+
+### Ejemplos
+- `Llama-3.2-Vision`
+- `Phi-3-Vision`
+
+---
+
+## `vl` (Vision-Language)
+
+Forma abreviada de *Vision-Language*.  
+Muy común en **papers académicos** y modelos **open-source**.
+
+### Ejemplos
+- `Qwen-VL`
+- `Qwen2.5-VL`
+
+---
+
+## `multimodal`
+
+Menos común como sufijo en el nombre del modelo.  
+Se utiliza más en **documentación** y descripciones oficiales.
+
+Indica soporte para:
+- Texto + imagen  
+- A veces también audio o video
+
+### Ejemplo
+- `GPT-4 Multimodal`
+
+---
+
+## `mm` (MultiModal)
+
+Abreviatura menos frecuente de *MultiModal*.
+
+### Ejemplo
+- `InternVL-MM`
+
+---
+
+## `v` / `vision-instruct`
+
+Combinación de:
+- Capacidades de **visión**
+- **Instruction tuning** (seguir instrucciones humanas)
+
+Este tipo de modelos suele ser ideal para chat con imágenes.
+
+### Ejemplos
+- `LLaVA-1.6`
+- `LLaVA-Instruct`
